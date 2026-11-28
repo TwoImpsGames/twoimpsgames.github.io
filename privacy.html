@@ -15,7 +15,7 @@ a{color:var(--pink)}.meta{color:var(--soft);margin:0 0 24px}ul{padding-left:22px
 
 <div class="card"><b>In short:</b> the game has no accounts of its own: your progress is kept on
 your phone. Online Arena matches connect you with another player through Google Firebase, under a random id
-and a made-up name. If you use Google Play Games, the game sends your scores and achievements to it and keeps a copy of your
+and your Google Play Games gamer name (a made-up name if you aren't signed in to Play Games). If you use Google Play Games, the game sends your scores and achievements to it and keeps a copy of your
 progress there (cloud save). Optional reward videos come from Google AdMob, which collects some device information to
 show them. Purchases are handled by Google Play; we never see your payment details.</div>
 
@@ -32,9 +32,11 @@ backup is turned on, Android may include it in your own Google backup, which you
 <p>To match you with another player in the Arena, the game uses Google Firebase, a service that connects the two
 players' games. When you open the Arena, the game signs in to Firebase anonymously: Firebase gives this copy of the game
 a random id, with no name, email or account attached. While you look for a match and while you play one, the game sends
-that id, your Arena trophies, a made-up candy name (like "Gummy Fox"), the game's version and what happens in the match
-(your towers, the demons on your side, your castle's lives and the cards you play) to the game's Firebase database, so
-the other player's game can show your side of the battle. A search is removed when you stop searching, and a match's
+that id, your Arena trophies, your name for the match, the game's version and what happens in the match (your towers,
+the demons on your side, your castle's lives and the cards you play) to the game's Firebase database, so the other
+player's game can show your side of the battle. Your name for the match is your Google Play Games gamer name if you're
+signed in to Play Games on your phone, otherwise a made-up candy name (like "Gummy Fox"); the other player sees it
+during the match, and you see theirs. A search is removed when you stop searching, and a match's
 records are deleted when it ends. We use this only to run the matches. Firebase is run by Google; its handling of this
 data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
 <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a>. If you never open the Arena,
@@ -91,7 +93,8 @@ Subscriptions</b>.</p>
 
 <h2>Children</h2>
 <p>The game isn't directed at children under 13, and we don't knowingly collect personal information from them. The
-game itself collects no personal information from anyone. If you're a parent and have a question, write to us.</p>
+game itself collects no personal information from anyone, apart from the name used in online Arena matches
+(above). If you're a parent and have a question, write to us.</p>
 
 <h2>Selling or sharing data</h2>
 <p>We don't sell personal information, and we don't receive the data the ad SDK collects: it goes to Google, as
